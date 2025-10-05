@@ -1,0 +1,17 @@
+### Archivos de Sistema Operativo ###
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+### Archivos de Editores de Código ###
+
+# Visual Studio Code
+.vscode
